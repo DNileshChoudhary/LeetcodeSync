@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0039-combination-sum) |
 | [0134-gas-station](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0134-gas-station) |
 | [0189-rotate-array](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0189-rotate-array) |
 | [0561-array-partition](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0561-array-partition) |
@@ -222,4 +223,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0704-binary-search) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/2089-find-target-indices-after-sorting-array) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
