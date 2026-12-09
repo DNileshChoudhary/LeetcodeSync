@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0039-combination-sum) |
+| [0078-subsets](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0078-subsets) |
 | [0134-gas-station](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0134-gas-station) |
 | [0189-rotate-array](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0189-rotate-array) |
 | [0561-array-partition](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0561-array-partition) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0078-subsets) |
 | [1486-xor-operation-in-an-array](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/1486-xor-operation-in-an-array) |
 | [1720-decode-xored-array](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/1720-decode-xored-array) |
 ## Bracket Sequences
@@ -227,4 +229,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0039-combination-sum) |
+| [0078-subsets](https://github.com/DNileshChoudhary/LeetcodeSync/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
